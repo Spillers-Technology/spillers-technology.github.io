@@ -11,7 +11,7 @@ than résumé-first.
 
 ## Page structure
 
-1. **Hero** — the studio's purpose and a release-linked console of the four flagship downloads.
+1. **Hero** — the studio's purpose and a release-linked console of the six featured releases.
 2. **Headliners** — AnchorDesk and ComFlow with real screenshots, plus Partner Center Bridge as a wide third feature; each states its license and maturity.
 3. **More from the workshop** — NetViz (featured), RetroSpool, and OpsQuest, then PortGlass and flyw8t, followed by an "Off the clock" strip for Corporate-Simulator and SpillerMug.
 4. **Custom software** — the operational-workflow service offer, capability tags, and method.
@@ -25,21 +25,18 @@ BSD-2-Clause. Public source is still described separately from open-source licen
 
 ## Product positioning
 
-- **AnchorDesk** — MIT, self-hosted service desk with device and RMM context. Integration
-  maturity is labeled per connector (Jira beta; ConnectWise, NinjaOne, Datto alpha).
-- **ComFlow** — MIT (adopted in v4.0.0), self-hostable or multi-tenant voicemail workflow.
-  A voicemail regulator, deliberately not an AI receptionist.
-- **Partner Center Bridge** — MIT, pre-1.0. Core deploy/provisioning/Find User workflows are
-  marked stable in the repo; workflows, mailbox repair, config snapshots, and MCP are beta;
-  two-way LDAP sync is planned, not built.
-- **NetViz** — 1.0. Windows (Authenticode-signed) and Linux downloads; no prebuilt macOS.
+- **AnchorDesk** — self-hosted service desk with project contracts, SLA targets and device-linked tickets.
+  Jira sync is beta. ConnectWise, NinjaOne and Datto are alpha.
+- **ComFlow** — self-hostable or multi-tenant voicemail review and ticket handoff.
+- **Partner Center Bridge** — Windows workbench or shared server for Microsoft 365. Tenant audits are beta.
+- **NetViz** — site-scoped discovery, managed probes and read-only inventory export to AnchorDesk.
 - **RetroSpool** — pre-1.0; the capture/render pipeline, operator console, and public
   submission intake work. The queue poller and the S3/SFTP export fan-out are marked
   *planned* in the repo — say "planned, not built", not "in development".
 - **OpsQuest** — public trial (Android APK on GitHub Releases).
 - **PortGlass** — pre-1.0 (v0.4); signed Windows build; security-reviewed, open findings public.
-- **flyw8t** — pre-release (v0.1); not production-ready, unsigned binaries.
-- **Corporate-Simulator** — pre-1.0 replay MVP; live model seats are planned.
+- **flyw8t** — public prerelease with Windows site enrollment, device activity and attended screenshot permissions.
+- **Corporate-Simulator** — pre-1.0 meeting replay and human-authored motions and founder drafts. Live model seats are planned.
 - **SpillerMug** — playable browser game.
 
 ## Files
