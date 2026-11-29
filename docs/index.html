@@ -52,7 +52,8 @@
           { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareApplication", "name": "AnchorDesk", "applicationCategory": "BusinessApplication", "operatingSystem": "Docker, Kubernetes", "license": "https://opensource.org/licenses/MIT", "url": "https://spillerstech.us/AnchorDesk/" } },
           { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "ComFlow", "applicationCategory": "BusinessApplication", "operatingSystem": "Docker", "license": "https://opensource.org/licenses/MIT", "url": "https://spillerstech.us/ComFlow/" } },
           { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareApplication", "name": "Partner Center Bridge", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows, Docker, Kubernetes", "license": "https://opensource.org/licenses/MIT", "url": "https://spillerstech.us/PartnerCenterBridge/" } },
-          { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareApplication", "name": "NetViz", "applicationCategory": "NetworkingApplication", "operatingSystem": "Windows, Linux", "license": "https://opensource.org/licenses/MIT", "url": "https://spillerstech.us/netviz/" } }
+          { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareApplication", "name": "NetViz", "applicationCategory": "NetworkingApplication", "operatingSystem": "Windows, Linux", "license": "https://opensource.org/licenses/MIT", "url": "https://spillerstech.us/netviz/" } },
+          { "@type": "ListItem", "position": 5, "item": { "@type": "SoftwareApplication", "name": "kvm-it", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows, macOS, Linux", "license": "https://opensource.org/licenses/MIT", "url": "https://spilloid.github.io/kvm-it/" } }
         ]
       }
     ]
@@ -164,6 +165,11 @@
             <span><strong>NetViz</strong><small>Multi-site device inventory</small></span>
             <b>v1.2.0 ↗</b>
           </a>
+          <a href="https://github.com/spilloid/kvm-it/releases/latest" target="_blank" rel="noopener">
+            <span class="appTile" aria-hidden="true"><img src="assets/apps/kvm-it.png" alt="" width="32" height="32"></span>
+            <span><strong>kvm-it</strong><small>Keyboard, video and mouse for the repair bench</small></span>
+            <b>v0.8.2 ↗</b>
+          </a>
           <a href="https://github.com/spilloid/portGlass/releases/latest" target="_blank" rel="noopener">
             <span class="appTile" aria-hidden="true"><img src="assets/apps/portglass.png" alt="" width="32" height="32"></span>
             <span><strong>PortGlass</strong><small>One device's web UI, no VPN</small></span>
@@ -264,6 +270,24 @@
             <a class="btn btnPrimary" href="https://spillerstech.us/PartnerCenterBridge/">Explore Partner Center Bridge →</a>
             <a class="textLink" href="https://github.com/Spillers-Technology/PartnerCenterBridge/releases/latest" target="_blank" rel="noopener">Latest release ↗</a>
             <a class="textLink" href="https://github.com/Spillers-Technology/PartnerCenterBridge" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="kvm-it" class="showcaseCard showcaseWide">
+        <a class="productShot lightbox-trigger" href="assets/kvm-it-console.png" data-lightbox>
+          <img src="assets/kvm-it-console.png" alt="The kvm-it console displaying a simulated PC boot menu" width="1942" height="1256" loading="lazy" decoding="async">
+        </a>
+        <div class="showcaseBody">
+          <div class="productMeta"><span>MIT licensed · v0.8.2</span><span>Windows, macOS &amp; Linux</span></div>
+          <h3 class="withTile"><span class="appTile" aria-hidden="true"><img src="assets/apps/kvm-it.png" alt="" width="32" height="32"></span>kvm-it</h3>
+          <p class="productPitch">Use your laptop to work on a PC from its first boot.</p>
+          <p>An HDMI capture card brings the target PC&rsquo;s screen into the app. An ESP32-S3 adapter presents your keyboard and mouse to the target over USB. You can enter the BIOS, pick a boot device and work through an installer before the PC has an operating system or a network connection.</p>
+          <p>I use kvm-it in my day-to-day support work, and I&rsquo;ve started distributing it to coworkers.</p>
+          <div class="productActions">
+            <a class="btn btnPrimary" href="https://spilloid.github.io/kvm-it/">Parts and setup</a>
+            <a class="textLink" href="https://github.com/spilloid/kvm-it/releases/latest" target="_blank" rel="noopener">Download kvm-it</a>
+            <a class="textLink" href="https://github.com/spilloid/kvm-it" target="_blank" rel="noopener">Source</a>
           </div>
         </div>
       </article>

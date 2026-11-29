@@ -11,8 +11,8 @@ than résumé-first.
 
 ## Page structure
 
-1. **Hero** — the studio's purpose and a release-linked console of the six featured releases.
-2. **Headliners** — AnchorDesk and ComFlow with real screenshots, plus Partner Center Bridge as a wide third feature; each states its license and maturity.
+1. **Hero** — the studio's purpose and a release-linked console of the seven featured releases.
+2. **Headliners** — AnchorDesk and ComFlow with real screenshots, plus wide features for Partner Center Bridge and kvm-it; each states its license and maturity.
 3. **More from the workshop** — NetViz (featured), RetroSpool, and OpsQuest, then PortGlass and flyw8t, followed by an "Off the clock" strip for Corporate-Simulator and SpillerMug.
 4. **Custom software** — the operational-workflow service offer, capability tags, and method.
 5. **Founder** — a concise explanation of Joey's operator and engineering mix.
@@ -29,6 +29,7 @@ BSD-2-Clause. Public source is still described separately from open-source licen
   Jira sync is beta. ConnectWise, NinjaOne and Datto are alpha.
 - **ComFlow** — self-hostable or multi-tenant voicemail review and ticket handoff.
 - **Partner Center Bridge** — Windows workbench or shared server for Microsoft 365. Tenant audits are beta.
+- **kvm-it** — bench KVM for BIOS and installer access. Joey uses it in daily support work and distributes it to coworkers. The product guide and releases live under spilloid.
 - **NetViz** — site-scoped discovery, managed probes and read-only inventory export to AnchorDesk.
 - **RetroSpool** — pre-1.0; the capture/render pipeline, operator console, and public
   submission intake work. The queue poller and the S3/SFTP export fan-out are marked
@@ -44,7 +45,7 @@ BSD-2-Clause. Public source is still described separately from open-source licen
 - `docs/` — static files served by GitHub Pages from `main:/docs`.
 - `docs/index.html` / `docs/style.css` — the complete storefront; no build step.
 - `docs/assets/apps/` — each product's icon at 192 px, shown in a shared tile (`.appTile`); products without a mark get a monogram (`.appMono`). Update the hero version labels on release.
-- `docs/assets/` — product screenshots (AnchorDesk, ComFlow, Partner Center Bridge, NetViz), the social card, and dependency-free
+- `docs/assets/` — product screenshots (AnchorDesk, ComFlow, Partner Center Bridge, NetViz, kvm-it), the social card, and dependency-free
   interaction scripts.
 - `docs/privacy.html` — plain-language disclosure for website replay and the
   ComFlow demo line.
