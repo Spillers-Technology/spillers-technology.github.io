@@ -14,7 +14,7 @@ product screenshots. It shares the visual identity of Joey’s
 2. **Custom work and training** — workshops, integrations, MCP tools, and help with deployment.
 3. **About** — Joey’s background and how he works with a team.
 4. **Software** — AnchorDesk, ComFlow, Partner Center Bridge, and kvm-it with screenshots, maturity, and source links.
-5. **Workshop** — NetViz, RetroSpool, OpsQuest, PortGlass, and flyw8t, followed by Corporate-Simulator and SpillerMug.
+5. **Workshop** — NetViz, RetroSpool, OpsQuest, PortGlass, flyw8t, SpoolSmith and tuldMi, followed by Corporate-Simulator and SpillerMug.
 6. **Contact** — a short email prompt, public source, and the ComFlow demo line with a recording notice.
 
 Use GitHub’s `/releases/latest` for stable downloads. For a prerelease or a specific
@@ -29,13 +29,15 @@ SpillerMug uses BSD-2-Clause.
   Jira sync is beta. ConnectWise, NinjaOne and Datto are alpha.
 - **ComFlow** — self-hostable or multi-tenant voicemail review and ticket handoff.
 - **Partner Center Bridge** — Windows workbench or shared server for Microsoft 365. Tenant audits are beta.
-- **kvm-it** — bench KVM for BIOS and installer access. Joey uses it in daily support work and distributes it to coworkers. The product guide and releases live under spilloid.
+- **kvm-it** — bench KVM for BIOS and installer access. Joey uses it in daily support work and distributes it to coworkers.
 - **NetViz** — site-scoped discovery, managed probes and read-only inventory export to AnchorDesk.
 - **RetroSpool** — pre-1.0. The capture and rendering pipeline, operator console, and
   submission intake work. Automatic queue polling and S3, SFTP, and FTPS delivery are planned.
 - **OpsQuest** — public trial (Android APK on GitHub Releases).
 - **PortGlass** — pre-1.0. A signed Windows build provides access to one approved device through a site probe.
 - **flyw8t** — public prerelease with Windows site enrollment, device activity and attended screenshot permissions.
+- **SpoolSmith** — copy and review Windows printer setups or package them for Intune.
+- **tuldMi** — searchable transcripts with optional audio playback. Mac support is in preview. The app does not encrypt stored history.
 - **Corporate-Simulator** — pre-1.0 meeting replay and human-authored motions and founder drafts. Live model seats are planned.
 - **SpillerMug** — playable browser game.
 
