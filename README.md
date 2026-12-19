@@ -1,27 +1,27 @@
 # spillerstech.us
 
-The product storefront for **Spillers Technology**, Joseph "Joey" Spillers'
-independent software studio for IT operations.
+**Spillers Technology** is Joseph “Joey” Spillers’ independent software studio
+in Indianapolis. Clients can hire Joey for a one-hour IT consultation. Hands-on
+work and training are optional and scoped separately.
 
-The visual direction is **black-tie workshop**: satin-black surfaces, warm ivory,
-champagne details, and an editorial rhythm around real product evidence. The site
-stays connected to the amber personal brand at
-[spilloid.github.io](https://spilloid.github.io), but it is product-first rather
-than résumé-first.
+The homepage uses satin-black surfaces, warm ivory, champagne accents, and real
+product screenshots. It shares the visual identity of Joey’s
+[personal portfolio](https://spilloid.github.io).
 
 ## Page structure
 
-1. **Hero** — the studio's purpose and a release-linked console of the seven featured releases.
-2. **Headliners** — AnchorDesk and ComFlow with real screenshots, plus wide features for Partner Center Bridge and kvm-it; each states its license and maturity.
-3. **More from the workshop** — NetViz (featured), RetroSpool, and OpsQuest, then PortGlass and flyw8t, followed by an "Off the clock" strip for Corporate-Simulator and SpillerMug.
-4. **Custom software** — the operational-workflow service offer, capability tags, and method.
-5. **Founder** — a concise explanation of Joey's operator and engineering mix.
-6. **Contact** — email, public source, and a disclosed ComFlow demo line.
+1. **Consulting** — one paid hour with Joey, five example questions, and an email request. Agree on the fee before scheduling.
+2. **Custom work and training** — workshops, integrations, MCP tools, and help with deployment.
+3. **About** — Joey’s background and how he works with a team.
+4. **Software** — AnchorDesk, ComFlow, Partner Center Bridge, and kvm-it with screenshots, maturity, and source links.
+5. **Workshop** — NetViz, RetroSpool, OpsQuest, PortGlass, and flyw8t, followed by Corporate-Simulator and SpillerMug.
+6. **Contact** — a short email prompt, public source, and the ComFlow demo line with a recording notice.
 
-Release links use GitHub's `/releases/latest` route instead of embedding version
-numbers that immediately become stale. Every flagship is MIT-licensed; SpillerMug is
-BSD-2-Clause. Public source is still described separately from open-source licensing
-— check the repo's LICENSE before making a licensing claim about a new product.
+Use GitHub’s `/releases/latest` for stable downloads. For a prerelease or a specific
+asset, check which release actually contains it. The OpsQuest APK link points to
+the release with the Android build. Check each repository’s license before
+describing a project as open source. The four featured products use MIT.
+SpillerMug uses BSD-2-Clause.
 
 ## Product positioning
 
@@ -31,11 +31,10 @@ BSD-2-Clause. Public source is still described separately from open-source licen
 - **Partner Center Bridge** — Windows workbench or shared server for Microsoft 365. Tenant audits are beta.
 - **kvm-it** — bench KVM for BIOS and installer access. Joey uses it in daily support work and distributes it to coworkers. The product guide and releases live under spilloid.
 - **NetViz** — site-scoped discovery, managed probes and read-only inventory export to AnchorDesk.
-- **RetroSpool** — pre-1.0; the capture/render pipeline, operator console, and public
-  submission intake work. The queue poller and the S3/SFTP export fan-out are marked
-  *planned* in the repo — say "planned, not built", not "in development".
+- **RetroSpool** — pre-1.0. The capture and rendering pipeline, operator console, and
+  submission intake work. Automatic queue polling and S3, SFTP, and FTPS delivery are planned.
 - **OpsQuest** — public trial (Android APK on GitHub Releases).
-- **PortGlass** — pre-1.0 (v0.4); signed Windows build; security-reviewed, open findings public.
+- **PortGlass** — pre-1.0. A signed Windows build provides access to one approved device through a site probe.
 - **flyw8t** — public prerelease with Windows site enrollment, device activity and attended screenshot permissions.
 - **Corporate-Simulator** — pre-1.0 meeting replay and human-authored motions and founder drafts. Live model seats are planned.
 - **SpillerMug** — playable browser game.
@@ -43,8 +42,8 @@ BSD-2-Clause. Public source is still described separately from open-source licen
 ## Files
 
 - `docs/` — static files served by GitHub Pages from `main:/docs`.
-- `docs/index.html` / `docs/style.css` — the complete storefront; no build step.
-- `docs/assets/apps/` — each product's icon at 192 px, shown in a shared tile (`.appTile`); products without a mark get a monogram (`.appMono`). Update the hero version labels on release.
+- `docs/index.html` / `docs/style.css` — the homepage, served without a build step.
+- `docs/assets/apps/` — each product's icon at 192 px, shown in a shared tile (`.appTile`); products without a mark get a monogram (`.appMono`). Check the version labels and download links on product cards after each release.
 - `docs/assets/` — product screenshots (AnchorDesk, ComFlow, Partner Center Bridge, NetViz, kvm-it), the social card, and dependency-free
   interaction scripts.
 - `docs/privacy.html` — plain-language disclosure for website replay and the
