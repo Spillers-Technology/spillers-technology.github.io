@@ -43,6 +43,9 @@ SpillerMug uses BSD-2-Clause.
 
 - `docs/` — static files served by GitHub Pages from `main:/docs`.
 - `docs/index.html` / `docs/style.css` — the homepage, served without a build step.
+  Cloudflare can cache the CSS for four hours. When the stylesheet changes, update
+  its `?v=` value in `docs/index.html` with the first 12 characters of
+  `git hash-object docs/style.css`. Check the published homepage with a normal reload.
 - `docs/assets/apps/` — each product's icon at 192 px, shown in a shared tile (`.appTile`); products without a mark get a monogram (`.appMono`). Check the version labels and download links on product cards after each release.
 - `docs/assets/` — product screenshots (AnchorDesk, ComFlow, Partner Center Bridge, NetViz, kvm-it), the social card, and dependency-free
   interaction scripts.
